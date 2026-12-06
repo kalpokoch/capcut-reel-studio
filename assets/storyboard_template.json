@@ -1,0 +1,30 @@
+{
+  "name": "NewReel",
+  "song": "../../SONG.mp3",
+  "song_start": 0.0,
+  "color": "#B5121B",
+  "font": "Roboto_BlkCn",
+  "title": {"text": "BIG TITLE", "left": "2026", "right": "SMALL LINE", "shots": 3},
+  "grain": true,
+  "sfx": true,
+  "end_card_beats": 2,
+  "shots": [
+    {"clip": "CLIP_A", "at": 1.0, "beats": 2, "zoom": true, "shutter": true},
+    {"clip": "CLIP_B", "at": 4.0, "beats": 1, "mode": "framed", "wipe_in": true},
+    {"clip": "CLIP_C", "at": 2.0, "beats": 1, "flash": "white"},
+    {"clip": "CLIP_D", "at": 5.0, "beats": 1, "duotone": true},
+    {"mode": "card", "text": "WORD ONE", "beats": 1},
+    {"clip": "CLIP_E", "at": 3.0, "beats": 1, "transition": "Woosh"},
+    {"mode": "split", "clip": "CLIP_F", "at": 8.0, "clip2": "CLIP_G", "at2": 2.0, "beats": 2, "label": "SHORT LABEL"},
+    {"clip": "CLIP_H", "at": 6.0, "beats": 1, "flash": "negative"},
+    {"clip": "CLIP_I", "at": 2.0, "beats": 1, "highlight": "PLACE", "track_region": [0.25, 0.3, 0.75, 0.6]},
+    {"mode": "card", "text": "WORD TWO", "beats": 1, "sfx": ["riser"]},
+    {"clip": "CLIP_J", "at": 3.0, "beats": 4, "track": true, "shake_at": 0.45},
+    {"clip": "CLIP_K", "at": 1.0, "beats": 1, "letterbox": true},
+    {"clip": "CLIP_L", "at": 9.0, "beats": 2, "pop_layers": true, "crop_zoom": 1.8, "focus": 0.5, "focus_y": 0.55},
+    {"clip": "CLIP_M", "at": 5.0, "beats": 2, "mode": "framed", "label": "SHORT LABEL"},
+    {"clip": "CLIP_N", "at": 4.0, "beats": 1, "roto": true, "highlight": "PLACE", "focus": 0.5},
+    {"clip": "CLIP_O", "at": 2.0, "beats": 1, "block_in": true},
+    {"clip": "CLIP_P", "at": 6.0, "beats": 2, "light_leak": true}
+  ]
+}
